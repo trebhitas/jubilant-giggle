@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Você é especial!</title>
+  <style>
+    body {
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      min-height: 100vh;
+      margin: 0;
+      background: linear-gradient(135deg, #ffdde1, #ee9ca7);
+      font-family: 'Comic Sans MS', cursive, sans-serif;
+      text-align: center;
+      color: #333;
+      animation: fadeIn 2s ease-in;
+    }
+
+    h1 {
+      font-size: 3.5em;
+      color: #ff4e50;
+      margin: 20px 0;
+      animation: bounce 2s infinite;
+    }
+
+    p {
+      font-size: 1.4em;
+      margin: 10px 20px;
+      max-width: 600px;
+    }
+
+    .gif, .foto , .gifdois {
+      margin: 20px 0;
+      border-radius: 15px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+      animation: float 3s ease-in-out infinite;
+    }
+
+    .gif {
+      width: 250px;
+    }
+
+    .gifdois {
+       width: 250px; 
+    }
+
+    .foto {
+      width: 200px;
+      border: 4px solid white;
+    }
+
+    .container {
+        display: flex;
+        justify-content: center;
+        gap: 10px;
+    }
+
+    .container img {
+        width: 300px;
+        height: auto;
+        border-radius: 8px;
+    }
+
+    /* Animações */
+    @keyframes fadeIn {
+      from {opacity: 0;}
+      to {opacity: 1;}
+    }
+
+    @keyframes bounce {
+      0%, 100% {transform: translateY(0);}
+      50% {transform: translateY(-10px);}
+    }
+
+    @keyframes float {
+      0%, 100% {transform: translateY(0);}
+      50% {transform: translateY(-8px);}
+    }
+
+    #mensagem {
+      display: none; /* começa invisível */
+      margin-top: 30px;
+      font-size: 1.5em;
+      background: rgba(255, 255, 255, 0.2); /* caixa com leve transparência */
+      padding: 20px;
+      border-radius: 15px; /* cantos arredondados */
+      animation: fadeIn 1s ease-in-out; /* animação de aparecer */
+    }
+
+    /* animação de entrada suave */
+    @keyframes fadeIn {
+      from { opacity: 0; transform: scale(0.9); }
+      to { opacity: 1; transform: scale(1); }
+    }
+  </style>
+</head>
+<body>
+  <h1>🎉 Dia da Souza com Z! 🎂</h1>
+  <p>Feliz seu dia! te desejo que ele seja cheio de amor, alegria, abraços apertados e muitos sorrisos! 🥳✨</p>
+
+  <div class="container">
+  <img src="aniversario minnie.gif" alt="Gif fofo" class="gif"> 
+  <img src="quel.jpg" alt="Foto Quel" class="foto">
+  <img src="minnieCake.gif" alt="Gif cake" class="gifdois">
+</div>
+
+ <button class="btn" onclick="mostrarMensagem()">Abra a mensagem</button>
+
+  <div id="mensagem">
+Hoje é dia de celebrar a vida de uma pessoa incrível que tenho a sorte de ter por perto. Que o seu novo ciclo seja cheio de conquistas, alegrias e momentos inesquecíveis. Você merece tudo de melhor que o universo pode oferecer. 💖
+Que nunca faltem saúde, amor, paz e motivos para sorrir! Aproveite muito o seu dia, porque ele é todinho seu! 🎉🎂🎁
+Deus abençoe sua vida hoje e sempre! Agradeço por todos os momentos, conselhos e todo carinho. Saiba que voce é muito especial para mim! Amo sua vida e sou feliz por ter lhe conhecido!
+</div>
+
+  <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.5.1/dist/confetti.browser.min.js"></script>
+  <script>
+    function mostrarMensagem() {
+      document.getElementById("mensagem").style.display = "block";
+      confetti({
+        particleCount: 300,
+        spread: 180,
+        origin: { y: 0.6 }
+      });
+    }
+  </script>
+    
+</body>
+</html>
